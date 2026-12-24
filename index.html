@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
 <meta name="color-scheme" content="light" />
 <link rel="icon" href="data:," />
-<title>VELORA — Women's Bags &amp; Shoes | Amazon Picks in 3D</title>
-<meta name="description" content="Shop women's bags and shoes at VELORA: browse a 3D rail, see each piece tried on, and explore 10 hand-picked Amazon bags and shoes with honest prices and buying notes.">
+<title>VELORA — Walk-In Women's Bags &amp; Shoes Boutique | Amazon Picks</title>
+<meta name="description" content="Walk into VELORA: scroll through the door, down the bag aisle and shoe aisle, and into the Try It On salon. 10 hand-picked Amazon bags and shoes, a 3D rail, and honest prices.">
 <meta name="robots" content="index, follow">
 <link rel="canonical" href="https://velora-store-mu.vercel.app/">
 <meta property="og:type" content="website">
@@ -502,6 +502,212 @@
   .girl img.pose{filter:drop-shadow(0 18px 16px rgba(70,30,110,.14))}
   .girl .feet-shadow{width:52%;height:24px;background:radial-gradient(closest-side,rgba(70,30,110,.28),rgba(70,30,110,.08) 58%,transparent)}
   @media (max-width:420px){.sticky-cart .sc-add{padding:11px 12px}.sc-info s{display:none}.qv-open{top:10px;right:10px;padding:8px 12px}.info-card{border-radius:20px}}
+  /* =====================================================================
+     WALK-IN BOUTIQUE — scroll karo, dukaan ke ANDAR walk karo.
+     Darwaza khulta hai, phir Bag Aisle, phir Shoe Aisle, phir Try It On
+     salon. Camera scroll se aage badhta hai; har kamra samne aa kar
+     rukta hai taake products par click ho sake, phir peeche guzar jata
+     hai. Sirf transform/opacity chalta hai — phone aur slow net par
+     bhi smooth. Photos wahi hain jo neeche Amazon Picks mein hain,
+     is liye extra download bilkul nahi.
+     ===================================================================== */
+  #hero,#tryon{scroll-margin-top:78px}
+  @media (max-width:640px){ #hero,#tryon{scroll-margin-top:112px} }
+  .walk{position:relative;height:380vh;background:linear-gradient(180deg,#fff7fb,#fff)}
+  .walk-sticky{position:sticky;top:0;height:100svh;overflow:hidden;--wp:0;
+    background:radial-gradient(120% 90% at 50% 0%,#fff 30%,#fff0f6 68%,#ffe4ef 100%)}
+  /* deewarein aur farsh: surang jaisi gehrai, scroll ke saath sarakte hain */
+  .walk-wall{position:absolute;top:0;bottom:0;width:34%;pointer-events:none;opacity:.55;
+    background:repeating-linear-gradient(180deg,transparent 0 118px,rgba(201,24,74,.16) 118px 120px),
+               linear-gradient(90deg,rgba(236,72,153,.14),transparent);
+    background-position:0 calc(var(--wp)*820px),0 0}
+  .walk-wall.l{left:0;transform:perspective(700px) rotateY(38deg);transform-origin:left center}
+  .walk-wall.r{right:0;transform:perspective(700px) rotateY(-38deg);transform-origin:right center;
+    background:repeating-linear-gradient(180deg,transparent 0 118px,rgba(124,58,237,.16) 118px 120px),
+               linear-gradient(-90deg,rgba(124,58,237,.14),transparent);
+    background-position:0 calc(var(--wp)*820px),0 0}
+  .walk-floor{position:absolute;left:-30%;right:-30%;bottom:-12%;height:46%;pointer-events:none;
+    transform:perspective(620px) rotateX(64deg);transform-origin:50% 100%;
+    background:repeating-linear-gradient(90deg,rgba(42,22,56,.10) 0 2px,transparent 2px 120px),
+               repeating-linear-gradient(0deg,rgba(201,24,74,.13) 0 2px,transparent 2px 92px),
+               linear-gradient(180deg,rgba(255,228,239,.2),#fff);
+    background-position:0 0,0 calc(var(--wp)*1100px),0 0}
+  .walk-lights{position:absolute;left:50%;top:74px;transform:translateX(-50%);display:flex;gap:9vw;
+    pointer-events:none}
+  .walk-lights i{width:9px;height:9px;border-radius:50%;background:#f6c453;
+    box-shadow:0 0 18px 7px rgba(246,196,83,.55)}
+  @media (max-width:640px){ .walk-lights{top:118px} .walk-wall{width:22%} }
+
+  .room{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;
+    justify-content:center;padding:88px clamp(14px,4vw,44px) 74px;will-change:transform,opacity;
+    transform-origin:50% 56%}
+  @media (max-width:640px){ .room{padding:126px 12px 66px} }
+  .room-kicker{font-size:11px;font-weight:800;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+  .room h2{font-family:var(--serif);font-size:clamp(32px,5.4vw,56px);font-weight:600;line-height:1.02;
+    margin:6px 0 4px;text-align:center}
+  .room h2 i{background:linear-gradient(100deg,#c9184a,#7c3aed);-webkit-background-clip:text;
+    background-clip:text;color:transparent}
+  .room .room-sub{color:var(--muted);font-size:14.5px;margin:0 0 18px;text-align:center;max-width:560px;line-height:1.55}
+
+  /* --- entrance: dukaan ka darwaza --- */
+  .facade{position:relative;width:min(680px,94vw);text-align:center;display:flex;flex-direction:column;align-items:center}
+  .facade .sign{font-family:var(--serif);font-size:clamp(44px,9vw,84px);font-weight:700;
+    letter-spacing:.16em;line-height:1;color:var(--ink)}
+  .facade .sign b{color:#2563eb;font-weight:700}
+  .facade .sign-sub{font-size:11px;font-weight:800;letter-spacing:.52em;color:#2563eb;margin:4px 0 16px}
+  .doorway{position:relative;height:min(44vh,380px);margin:0 auto;width:min(430px,86vw);
+    border:3px solid #d9b98a;border-bottom:none;border-radius:215px 215px 0 0;overflow:hidden;
+    background:radial-gradient(90% 100% at 50% 20%,#fff8e6,#ffe9f2 70%,#ffd9e8);
+    box-shadow:0 30px 60px rgba(201,24,74,.20), inset 0 0 0 10px rgba(255,255,255,.55)}
+  .doorway .inside{position:absolute;inset:0;display:flex;align-items:flex-end;justify-content:center;gap:6%}
+  .doorway .inside img{height:62%;width:auto;object-fit:contain;filter:drop-shadow(0 18px 16px rgba(70,30,110,.28))}
+  .door{position:absolute;top:0;bottom:0;width:50.5%;z-index:2;will-change:transform;
+    background:linear-gradient(180deg,rgba(255,255,255,.88),rgba(255,240,246,.72));
+    border:2px solid rgba(168,127,69,.65)}
+  .door::after{content:"";position:absolute;top:52%;width:9px;height:64px;border-radius:99px;
+    background:linear-gradient(180deg,#e9c46a,#a87f45)}
+  .door.l{left:0;border-radius:215px 0 0 0}.door.l::after{right:14px}
+  .door.r{right:0;border-radius:0 215px 0 0}.door.r::after{left:14px}
+  .walk-hint{margin-top:20px;display:inline-flex;align-items:center;gap:10px;font-size:12px;
+    font-weight:800;letter-spacing:.22em;text-transform:uppercase;color:var(--muted)}
+  .walk-hint .chev{width:26px;height:26px;border-radius:50%;border:1.5px solid var(--arch-line);
+    display:grid;place-items:center;color:var(--accent);animation:walkBob 1.6s ease-in-out infinite}
+  @keyframes walkBob{50%{transform:translateY(5px)}}
+  .enter-btn{margin:16px auto 0;padding:14px 30px;min-height:52px;display:inline-flex}
+
+  /* --- shop ke andar: ek taraf BAGS ki almari, doosri taraf SHOES ki
+         almari, beech mein rasta. Har product apne khane (compartment)
+         mein sajaa hai, neeche lakdi ka takhta (shelf plank). --- */
+  .aisle{display:grid;grid-template-columns:1fr minmax(86px,190px) 1fr;
+    gap:clamp(8px,2vw,26px);width:min(1180px,100%);align-items:stretch}
+  .cabinet{border:3px solid #b98a4e;border-radius:16px 16px 10px 10px;overflow:hidden;
+    display:flex;flex-direction:column;position:relative;
+    background:linear-gradient(180deg,#fff8ef,#fff1f5);
+    box-shadow:0 26px 50px rgba(124,58,237,.16), inset 0 0 0 5px rgba(255,255,255,.6)}
+  .cabinet::after{content:"";position:absolute;inset:0;pointer-events:none;
+    background:linear-gradient(115deg,transparent 30%,rgba(255,255,255,.35) 45%,transparent 60%)}
+  .cab-head{padding:9px 6px 8px;text-align:center;color:#fff;position:relative;z-index:1;
+    font-family:var(--serif);font-size:clamp(19px,2.6vw,27px);font-weight:700;letter-spacing:.34em;
+    background:linear-gradient(90deg,#8a5a2b,#c99a5b 50%,#8a5a2b)}
+  .cab-head small{display:block;font-family:var(--sans);font-size:9px;font-weight:800;
+    letter-spacing:.3em;text-transform:uppercase;opacity:.85;margin-top:1px}
+  .shelf{display:flex;flex-direction:column;flex:1}
+  .wcard{flex:1;display:grid;grid-template-columns:auto 1fr;grid-template-areas:"ph info" "ph row";
+    column-gap:11px;row-gap:5px;align-items:center;padding:6px 12px;text-align:left;
+    border-bottom:7px solid #c99a5b;background:linear-gradient(180deg,#ffffff,#fff7fa);
+    box-shadow:inset 0 -8px 12px rgba(168,127,69,.14)}
+  .wcard:last-child{border-bottom:7px solid #8a5a2b}
+  .wcard .wph{grid-area:ph;width:clamp(56px,7.5vw,92px);height:clamp(46px,8vh,76px);
+    display:grid;place-items:center;background:#fff;border-radius:10px}
+  .wcard .wph img{max-height:100%;max-width:94%;width:auto;object-fit:contain;
+    filter:drop-shadow(0 10px 9px rgba(70,30,110,.20))}
+  .wcard .winfo{grid-area:info;min-width:0;align-self:end}
+  .wcard h3{font-size:13.5px;font-weight:800;line-height:1.25;margin:0 0 1px;
+    display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+  .wcard .wprice{font-family:var(--serif);font-size:21px;font-weight:700;line-height:1.1}
+  .wcard .wprice small{font-family:var(--sans);font-size:10px;color:var(--muted);font-weight:700}
+  .wcard .wrow{grid-area:row;display:flex;gap:7px;align-self:start}
+  .wcard a.buy{flex:1.35;padding:8px 6px;min-height:38px;font-size:12.5px;text-decoration:none}
+  .wcard .wadd{flex:1;padding:8px 6px;min-height:38px;font-size:12.5px}
+  /* beech ka rasta: farsh door tak jata hai, scroll par sarakta hai */
+  .aisle-path{position:relative;min-height:100%}
+  .path-floor{position:absolute;left:0;right:0;top:16%;bottom:0;
+    clip-path:polygon(36% 0,64% 0,104% 100%,-4% 100%);
+    background:repeating-linear-gradient(0deg,rgba(201,24,74,.20) 0 3px,transparent 3px 54px),
+               linear-gradient(180deg,#ffe4ef,#fff7fb 75%);
+    background-position:0 calc(var(--wp)*900px),0 0}
+  .far-arch{position:absolute;top:2%;left:50%;transform:translateX(-50%);width:min(128px,90%);
+    height:21%;border:3px solid #d9b98a;border-bottom:none;border-radius:90px 90px 0 0;
+    background:radial-gradient(90% 100% at 50% 25%,#fff8e6,#ffe9f2);
+    display:flex;align-items:flex-start;justify-content:center;padding-top:16%}
+  .far-arch span{font-family:var(--serif);font-weight:700;letter-spacing:.22em;font-size:13px;color:var(--ink)}
+  .aisle-path .lamp{position:absolute;left:50%;transform:translateX(-50%);border-radius:50%;
+    background:#f6c453;box-shadow:0 0 16px 6px rgba(246,196,83,.55)}
+  .lamp.l1{top:30%;width:7px;height:7px}.lamp.l2{top:47%;width:10px;height:10px}
+  .lamp.l3{top:68%;width:14px;height:14px}
+  @media (max-width:640px){
+    .aisle{grid-template-columns:1fr 36px 1fr;gap:6px}
+    .cab-head{font-size:16px;padding:7px 2px 6px}
+    .cab-head small{font-size:7.5px;letter-spacing:.18em}
+    .room[data-room="1"]{padding:112px 10px 88px}
+    .room[data-room="1"] h2{font-size:29px}
+    .room[data-room="1"] .room-sub{display:none}
+    .wcard{grid-template-areas:"ph info" "row row";column-gap:7px;row-gap:4px;
+      padding:5px 7px 6px;text-align:left}
+    .wcard .wph{width:40px;height:40px}
+    .wcard h3{font-size:10.5px;line-height:1.2}
+    .wcard .wprice{font-size:16px}
+    .wcard .wprice small{display:none}
+    .wcard .wrow{gap:5px}
+    .wcard a.buy,.wcard .wadd{font-size:8.8px;padding:5px 2px;height:34px;min-height:34px;
+      line-height:1.1;white-space:nowrap;letter-spacing:0}
+    .room .room-sub{font-size:13px;margin-bottom:12px}
+    .far-arch span{font-size:8px;letter-spacing:.12em}
+  }
+  @media (max-height:700px){
+    .room h2{font-size:30px}.room .room-sub{display:none}
+    .wcard .wph{height:42px}.wcard h3{-webkit-line-clamp:1}
+    .doorway{height:36vh}
+  }
+  /* chhoti height wala phone (667px tak): poori almari phir bhi fit */
+  @media (max-width:640px) and (max-height:760px){
+    .room[data-room="1"]{padding:104px 8px 56px}
+    .room[data-room="1"] .room-kicker{display:none}
+    .room[data-room="1"] h2{font-size:24px;margin:0 0 8px}
+    .cab-head{font-size:14px;padding:5px 2px 4px}
+    .cab-head small{display:none}
+    .wcard{padding:4px 6px 5px;row-gap:3px}
+    .wcard .wph{width:34px;height:34px}
+    .wcard h3{font-size:9.5px}
+    .wcard .wprice{font-size:14px}
+    .wcard a.buy,.wcard .wadd{font-size:8.5px;padding:4px 2px;height:30px;min-height:30px}
+  }
+
+  /* --- try-on salon --- */
+  .salon{display:flex;align-items:center;gap:clamp(16px,4vw,54px);width:min(980px,100%)}
+  .salon .sgirl{height:min(56vh,500px);width:auto;max-width:46vw;object-fit:contain;
+    filter:drop-shadow(0 22px 20px rgba(70,30,110,.20))}
+  .salon .stext{text-align:left;max-width:430px}
+  .salon .stext h2{text-align:left}
+  .salon .stext p{color:var(--muted);line-height:1.65;font-size:15px;margin:8px 0 20px}
+  .salon .srow{display:flex;gap:10px;flex-wrap:wrap}
+  .salon .srow .buy,.salon .srow .ghost{flex:1;padding:14px 16px;min-height:52px;font-size:14px;white-space:nowrap}
+  .salon .disc{font-size:12px;color:var(--muted);line-height:1.6;margin-top:16px}
+  @media (max-width:640px){
+    .salon{flex-direction:column;gap:6px;text-align:center}
+    .salon .sgirl{height:min(38vh,330px);max-width:74vw}
+    .salon .stext{text-align:center}
+    .salon .stext h2{text-align:center;font-size:32px}
+    .salon .stext p{font-size:13.5px;margin-bottom:14px}
+  }
+
+  /* --- walk progress + skip --- */
+  .walk-ui{position:absolute;left:50%;bottom:calc(14px + max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px)));
+    transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:14px;
+    background:rgba(255,255,255,.92);border:1px solid var(--line);border-radius:999px;
+    padding:8px 10px 8px 18px;box-shadow:0 16px 36px rgba(42,22,56,.16);max-width:calc(100vw - 20px)}
+  .walk-ui .wlabel{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;white-space:nowrap}
+  .walk-ui .wlabel b{color:var(--accent)}
+  .walk-dots{display:flex;gap:6px}
+  .walk-dots button{width:26px;height:26px;min-height:26px;border-radius:50%;border:none;padding:0;
+    background:transparent;display:grid;place-items:center}
+  .walk-dots button i{width:8px;height:8px;border-radius:99px;background:rgba(42,22,56,.25);transition:.3s;display:block}
+  .walk-dots button.on i{width:22px;background:var(--accent)}
+  .walk-skip{border:1.5px solid #2563eb;color:#1d4ed8;background:#fff;border-radius:999px;
+    padding:9px 16px;min-height:40px;font-size:12.5px;font-weight:800;white-space:nowrap}
+  @media (max-width:560px){ .walk-ui{gap:8px;padding-left:13px} .walk-ui .wlabel{font-size:10.5px}
+    .walk-dots button{width:20px} .walk-skip{padding:8px 12px} }
+
+  /* reduced motion: walk band, kamray seedhe ek ke neeche ek */
+  @media (prefers-reduced-motion: reduce){
+    .walk{height:auto}
+    .walk-sticky{position:relative;height:auto;overflow:visible}
+    .room{position:relative;inset:auto;opacity:1!important;transform:none!important;
+      pointer-events:auto!important;padding:44px 16px}
+    .walk-wall,.walk-floor,.walk-lights,.walk-ui{display:none}
+    .door{display:none}
+    .walk-hint .chev{animation:none}
+  }
   @media (prefers-reduced-motion: reduce){
     html{scroll-behavior:auto} .prod img{transition:filter .2s}
   }
@@ -523,7 +729,82 @@
 </header>
 
 <main>
-  <section class="hero">
+  <!-- WALK-IN BOUTIQUE: scroll karo aur dukaan ke andar walk karo —
+       darwaza, Bag Aisle, Shoe Aisle, Try It On salon. Har shelf par
+       wahi 10 asal Amazon products hain, un ke apne affiliate links
+       (tag zeeshanuk-20) ke saath. -->
+  <section class="walk" id="walk" aria-label="Walk-in boutique tour. Scroll to walk through the store.">
+    <div class="walk-sticky" id="walkSticky">
+      <div class="walk-wall l"></div><div class="walk-wall r"></div>
+      <div class="walk-floor"></div>
+      <div class="walk-lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+
+      <div class="room" data-room="0">
+        <div class="facade">
+          <div class="room-kicker">Welcome to</div>
+          <div class="sign">VEL<b>O</b>RA</div>
+          <div class="sign-sub">BAGS &amp; SHOES</div>
+          <div class="doorway" aria-hidden="true">
+            <div class="inside">
+              <img src="assets/prod-milano-v5.webp" alt="" decoding="async">
+              <img src="assets/prod-valentina-v5.webp" alt="" decoding="async">
+            </div>
+            <div class="door l" id="doorL"></div>
+            <div class="door r" id="doorR"></div>
+          </div>
+          <div><span class="walk-hint">Scroll to walk in
+            <span class="chev"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 9l7 7 7-7"/></svg></span>
+          </span></div>
+          <button class="buy enter-btn" id="enterBtn" type="button">Step Inside &#8595;</button>
+        </div>
+      </div>
+
+      <div class="room" data-room="1">
+        <div class="room-kicker">Inside the shop</div>
+        <h2>Bags <i>&amp;</i> Shoes</h2>
+        <p class="room-sub">Bags in the almari on your left, shoes on your right — walk the aisle between them.</p>
+        <div class="aisle">
+          <div class="cabinet">
+            <div class="cab-head">BAGS<small>Left almari &middot; 5 picks</small></div>
+            <div class="shelf" id="shelfBags"></div>
+          </div>
+          <div class="aisle-path" aria-hidden="true">
+            <div class="far-arch"><span>VELORA</span></div>
+            <div class="path-floor"></div>
+            <i class="lamp l1"></i><i class="lamp l2"></i><i class="lamp l3"></i>
+          </div>
+          <div class="cabinet">
+            <div class="cab-head">SHOES<small>Right almari &middot; 5 picks</small></div>
+            <div class="shelf" id="shelfShoes"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="room" data-room="2">
+        <div class="salon">
+          <img class="sgirl" src="assets/real-neutral-v5.webp" alt="VELORA model ready to try on bags and shoes" decoding="async">
+          <div class="stext">
+            <div class="room-kicker">Last stop</div>
+            <h2>Try It <i>On</i> Salon</h2>
+            <p>See each piece worn before you buy — she tries on the bags and shoes for you, then the 3D rail lets you swing every colour to the front.</p>
+            <div class="srow">
+              <button class="buy" id="salonTry" type="button">Try It On &#8595;</button>
+              <button class="ghost" id="salonRail" type="button">3D Rail</button>
+            </div>
+            <p class="disc">As an Amazon Associate, VELORA earns from qualifying purchases — at no extra cost to you.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="walk-ui">
+        <span class="wlabel" id="walkLabel"><b>01</b> Entrance</span>
+        <div class="walk-dots" id="walkDots" role="group" aria-label="Store rooms"></div>
+        <button class="walk-skip" id="walkSkip" type="button">Skip tour &#8595;</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="hero" id="hero">
     <div class="stage" id="stage" aria-label="3D product rail. Drag or swipe to browse.">
       <div class="wall"></div>
       <div class="word">VELORA</div>
@@ -1100,7 +1381,7 @@ PRODUCTS.forEach(function(p,ci){
         x.classList.toggle('on',x.dataset.f==='all');});
       buildTrack(); i=list.indexOf(p);
     }
-    window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
+    document.getElementById('hero').scrollIntoView({behavior:reduced?'auto':'smooth'});
     setTimeout(function(){ goTo(i); }, reduced?0:250);
   });
   grid.appendChild(card);
@@ -1647,7 +1928,7 @@ document.getElementById('lookRail').addEventListener('click',function(){
       x.classList.toggle('on',x.dataset.f==='all'); });
     buildTrack(); i=list.indexOf(p);
   }
-  window.scrollTo({top:0,behavior:reduced?'auto':'smooth'});
+  document.getElementById('hero').scrollIntoView({behavior:reduced?'auto':'smooth'});
   setTimeout(function(){ goTo(i); }, reduced?0:280);
 });
 buildTry();
@@ -1729,8 +2010,10 @@ var scrollFx=(function(){
     lastY=y; lastH=docH; lastVh=vh; lastRun=t;
     var maxScroll=Math.max(0,docH-vh);
 
-    /* upar wali stage peeche surang mein hat jati hai */
-    var k=clamp(y/Math.max(320,stage.clientHeight*.95));
+    /* upar wali stage peeche surang mein hat jati hai — naap stage ki
+       apni jagah se hai, page ke oopar se nahi, warna walk-in tour ke
+       baad rail pehle se hi chhoti aur dhundli milti */
+    var k=clamp((y-docTop(stage))/Math.max(320,stage.clientHeight*.95));
     if(k>0){
       stage.style.transform='perspective(1200px) translateY('+(y*.10)+'px) rotateX('
         +(k*7)+'deg) scale('+(1-k*.10)+')';
@@ -1818,6 +2101,167 @@ var INFO={
 })();
 buildTrack(); sync(); updateCart(); SP=spacing(); render(0); tryTick(0);
 requestAnimationFrame(loop);
+</script>
+<script>
+/* =====================================================================
+   WALK-IN BOUTIQUE — scroll hi camera hai.
+   Darwaza khulta hai, Bag Aisle samne aati hai, phir Shoe Aisle, phir
+   Try It On salon. Har kamra kuch dair rukta hai (dwell) taake shelf
+   ke products par araam se click ho, phir camera aage guzar jata hai
+   aur kamra bara ho kar peeche reh jata hai. Upar scroll karo to wapas
+   bahar nikal aate ho. Shelf par wahi 10 asal Amazon products hain jo
+   neeche Amazon Picks mein hain — wahi photos (extra download nahi),
+   wahi affiliate links (tag zeeshanuk-20), wahi prices.
+   ===================================================================== */
+(function(){
+  var WALK_PICKS=[
+    {id:'amz-bagsmart', type:'bag', cat:'Crossbody Bag', name:'BAGSMART Crossbody Hobo Bag',
+     img:'assets/amz-bagsmart.jpg', price:24.42, label:'$24.42',
+     amazon:'https://www.amazon.com/s?k=BAGSMART+crossbody+hobo+bag+women+quilted&tag=zeeshanuk-20'},
+    {id:'amz-joryin', type:'bag', cat:'Woven Bag', name:'Joryin Woven Crossbody Bag',
+     img:'assets/amz-joryin.jpg', price:25.99, label:'$25.99',
+     amazon:'https://www.amazon.com/s?k=Joryin+woven+crossbody+bag+women&tag=zeeshanuk-20'},
+    {id:'amz-fioretto', type:'bag', cat:'Canvas Tote', name:'FIORETTO Canvas Tote Bag',
+     img:'assets/amz-fioretto.jpg', price:24.25, label:'$24.25',
+     amazon:'https://www.amazon.com/s?k=FIORETTO+canvas+tote+bag+women+work&tag=zeeshanuk-20'},
+    {id:'amz-bostanten', type:'bag', cat:'Small Crossbody', name:'BOSTANTEN Small Crossbody Bag',
+     img:'assets/amz-bostanten.jpg', price:34.99, label:'$34.99',
+     amazon:'https://www.amazon.com/s?k=BOSTANTEN+small+crossbody+bag+women&tag=zeeshanuk-20'},
+    {id:'amz-yonben', type:'bag', cat:'Circle Bag', name:'YONBEN Circle Crossbody Bag',
+     img:'assets/amz-yonben.jpg', price:21.99, label:'$21.99',
+     amazon:'https://www.amazon.com/s?k=YONBEN+circle+crossbody+bag+women+round+purse&tag=zeeshanuk-20'},
+    {id:'amz-heels', type:'shoe', cat:'Heels', name:'DREAM PAIRS Strappy Stiletto Heels',
+     img:'assets/amz-heels.jpg', price:25.99, label:'$25.99',
+     amazon:'https://www.amazon.com/s?k=DREAM+PAIRS+strappy+stiletto+high+heels+women&tag=zeeshanuk-20'},
+    {id:'amz-sneakers', type:'shoe', cat:'Sneakers', name:'DREAM PAIRS Platform Chunky Sneakers',
+     img:'assets/amz-sneakers.jpg', price:23.99, label:'$23.99',
+     amazon:'https://www.amazon.com/s?k=DREAM+PAIRS+platform+chunky+sneakers+women+white&tag=zeeshanuk-20'},
+    {id:'amz-sandals', type:'shoe', cat:'Sandals', name:'DREAM PAIRS Ankle-Strap Heeled Sandals',
+     img:'assets/amz-sandals.jpg', price:35.99, label:'$35.99',
+     amazon:'https://www.amazon.com/s?k=DREAM+PAIRS+ankle+strap+heeled+sandals+women+chunky&tag=zeeshanuk-20'},
+    {id:'amz-boots', type:'shoe', cat:'Boots', name:'DREAM PAIRS Lug-Sole Ankle Boots',
+     img:'assets/amz-boots.jpg', price:43, label:'$40–$46',
+     amazon:'https://www.amazon.com/s?k=DREAM+PAIRS+lug+sole+combat+ankle+boots+women&tag=zeeshanuk-20'},
+    {id:'amz-flats', type:'shoe', cat:'Flats', name:'DREAM PAIRS Mary Jane Ballet Flats',
+     img:'assets/amz-flats.jpg', price:35.99, label:'$35.99',
+     amazon:'https://www.amazon.com/s?k=DREAM+PAIRS+Mary+Jane+ballet+flats+women&tag=zeeshanuk-20'}
+  ];
+  /* cart ke liye har pick ek mukammal product hai — Add to Bag par wahi
+     ud kar trolley mein girne wali animation chalti hai */
+  WALK_PICKS.forEach(function(p){
+    p.old=p.price; p.badge='Amazon Pick'; p.rating=''; p.desc='';
+    p.colors=[{n:'As shown', hex:'#c9184a', f:[0,1,1,0]}];
+    colorIdx[p.id]=0; sizeSel[p.id]='38';
+  });
+  function shelf(elId,type){
+    var box=document.getElementById(elId);
+    WALK_PICKS.filter(function(p){return p.type===type;}).forEach(function(p){
+      var card=document.createElement('article');
+      card.className='wcard';
+      card.innerHTML='<div class="wph"><img src="'+p.img+'" alt="'+p.name+'" decoding="async"></div>'
+        +'<div class="winfo"><h3>'+p.name+'</h3>'
+        +'<div class="wprice">'+p.label+' <small>on Amazon</small></div></div>'
+        +'<div class="wrow"><a class="buy" href="'+p.amazon+'" target="_blank" '
+        +'rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a>'
+        +'<button class="add wadd" type="button">Add to Bag</button></div>';
+      card.querySelector('.wadd').addEventListener('click',function(){
+        addToCart(false, card.querySelector('img'), null, p);
+      });
+      box.appendChild(card);
+    });
+  }
+  shelf('shelfBags','bag');
+  shelf('shelfShoes','shoe');
+
+  var walk=document.getElementById('walk'),
+      sticky=document.getElementById('walkSticky'),
+      rooms=Array.prototype.slice.call(walk.querySelectorAll('.room')),
+      doorL=document.getElementById('doorL'), doorR=document.getElementById('doorR'),
+      label=document.getElementById('walkLabel'),
+      dotsBox=document.getElementById('walkDots');
+  var NAMES=['Entrance','Bags & Shoes','Try It On'];
+  var STOPS=[0,0.5,0.985];   /* har kamray ke rukne ki jagah */
+  var dots=NAMES.map(function(n,i){
+    var b=document.createElement('button');
+    b.type='button'; b.setAttribute('aria-label','Go to '+n);
+    b.innerHTML='<i></i>';
+    b.addEventListener('click',function(){ goStop(i); });
+    dotsBox.appendChild(b);
+    return b;
+  });
+  function goStop(i){
+    var total=walk.offsetHeight-window.innerHeight;
+    var top=walk.getBoundingClientRect().top+window.scrollY;
+    window.scrollTo({top:top+STOPS[i]*total, behavior:reduced?'auto':'smooth'});
+  }
+  document.getElementById('enterBtn').addEventListener('click',function(){ goStop(1); });
+  document.getElementById('walkSkip').addEventListener('click',function(){
+    document.getElementById('hero').scrollIntoView({behavior:reduced?'auto':'smooth'});
+  });
+  document.getElementById('salonTry').addEventListener('click',function(){
+    document.getElementById('tryon').scrollIntoView({behavior:reduced?'auto':'smooth'});
+  });
+  document.getElementById('salonRail').addEventListener('click',function(){
+    document.getElementById('hero').scrollIntoView({behavior:reduced?'auto':'smooth'});
+  });
+  /* header filter dabao to tour se nikal kar seedha rail par jao */
+  document.getElementById('filters').addEventListener('click',function(e){
+    if(!e.target.closest('button')) return;
+    var r=walk.getBoundingClientRect();
+    if(r.bottom>window.innerHeight*0.6)
+      document.getElementById('hero').scrollIntoView({behavior:reduced?'auto':'smooth'});
+  });
+
+  if(reduced){ rooms.forEach(function(r){ r.removeAttribute('inert'); }); return; }
+
+  function clamp(v){ return v<0?0:v>1?1:v; }
+  /* har kamray mein rukna, phir tezi se aglay tak walk karna */
+  function dwell(x){
+    if(x>=2) return 2;
+    var i=Math.floor(x), f=x-i, t;
+    if(f<0.5) t=f*0.24;
+    else { var u=(f-0.5)/0.5; t=0.12+0.88*(u*u*(3-2*u)); }
+    return i+t;
+  }
+  var active=-1, ticking=false;
+  function render(){
+    ticking=false;
+    var total=walk.offsetHeight-window.innerHeight;
+    if(total<=0) return;
+    var p=clamp(-walk.getBoundingClientRect().top/total);
+    sticky.style.setProperty('--wp', p.toFixed(4));
+    var cam=dwell(p*2);
+    rooms.forEach(function(room,i){
+      var d=cam-i, s, o, y;
+      if(d<=-1){ s=0.42; o=0; y=26; }
+      else if(d<0){ s=1+d*0.58; o=clamp(1+d*1.15); y=-d*30; }
+      else if(d<0.62){ s=1+d*1.85; o=clamp(1-d*1.85); y=d*46; }
+      else { s=2.15; o=0; y=30; }
+      room.style.transform='translate3d(0,'+y.toFixed(1)+'px,0) scale('+s.toFixed(4)+')';
+      room.style.opacity=o.toFixed(3);
+      room.style.zIndex=String(10-Math.round(Math.abs(d)*4));
+      var live=Math.abs(d)<0.34;
+      room.style.pointerEvents=live?'auto':'none';
+      room.style.visibility=o<=0.01?'hidden':'visible';
+      if(live && active!==i){
+        active=i;
+        label.innerHTML='<b>0'+(i+1)+'</b> '+NAMES[i];
+        dots.forEach(function(b,j){ b.classList.toggle('on',j===i); });
+        rooms.forEach(function(r,j){
+          if(j===i) r.removeAttribute('inert'); else r.setAttribute('inert','');
+        });
+      }
+    });
+    /* darwaza pehli walk par khulta hai */
+    var open=clamp((cam-0.08)/0.5);
+    doorL.style.transform='translateX('+(-open*104)+'%)';
+    doorR.style.transform='translateX('+(open*104)+'%)';
+  }
+  function queue(){ if(!ticking){ ticking=true; requestAnimationFrame(render); } }
+  window.addEventListener('scroll',queue,{passive:true});
+  window.addEventListener('resize',queue);
+  render();
+})();
 </script>
 </body>
 </html>
