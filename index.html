@@ -517,6 +517,21 @@
     .card:hover,.arrow:hover,.sw:hover{transform:none}
     .card:hover .ph img{transform:none}
   }
+
+  /* ---------- legal: cookie consent + price/rating notes ---------- */
+  .price-note{font-size:12px;color:var(--muted);font-weight:600;line-height:1.5;margin:6px 0 0}
+  .d-rating-note{color:var(--muted);font-size:13px;font-weight:700;margin-top:6px}
+  .cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:400;max-width:860px;margin:0 auto;
+    background:#fff;color:var(--ink);border:1px solid var(--arch-line);border-radius:18px;
+    box-shadow:0 24px 60px rgba(58,15,52,.30);padding:18px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .cookie-banner[hidden]{display:none}
+  .cookie-banner p{flex:1 1 340px;margin:0;font-size:13.5px;line-height:1.6;color:var(--muted)}
+  .cookie-banner b{color:var(--ink)}
+  .cookie-actions{display:flex;gap:10px;flex-wrap:wrap}
+  .cookie-actions button{border-radius:999px;padding:11px 22px;font-size:13.5px;font-weight:800;min-height:44px}
+  .cookie-accept{background:linear-gradient(120deg,#2563eb,#1d4ed8);color:#fff;border:1px solid #1e40af}
+  .cookie-reject{background:#fff;color:var(--ink);border:1.5px solid var(--arch-line)}
+  .foot-business{font-weight:800;color:var(--ink);margin-top:10px}
 </style>
 </head>
 <body>
@@ -552,7 +567,7 @@
     </div>
 
     <aside class="detail" id="detail">
-      <div id="detailInner"><div class="d-cat">Handbag · Bestseller</div><h1 class="d-name">Milano Top-Handle Bag</h1><p class="d-desc">A structured silhouette in smooth leather with a polished silver clasp. Carries the day beautifully — phone, wallet, makeup and more. Browse VELORA's women's bags and shoes in 3D, see each piece tried on, and explore 10 Amazon picks below.</p><div class="d-price"><b>$89</b><s>$129</s><em>SAVE 31%</em></div></div>
+      <div id="detailInner"><div class="d-cat">Handbag · VELORA pick</div><h1 class="d-name">Milano Top-Handle Bag</h1><p class="d-desc">A structured silhouette in smooth leather with a polished silver clasp. Carries the day beautifully — phone, wallet, makeup and more. Browse VELORA's women's bags and shoes in 3D, see each piece tried on, and explore 10 Amazon picks below.</p><div class="d-price"><b>$89</b><s>$129</s><em>SAVE 31%</em></div><p class="price-note">Guide price only — the final price, including any taxes and shipping, is shown on Amazon before you pay.</p></div>
       <div class="buy-row">
         <button class="buy" id="buyNow"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="20" r="1.6"/><circle cx="18" cy="20" r="1.6"/><path d="M2 3h3l2.6 12.4a1.6 1.6 0 0 0 1.6 1.3h8.9a1.6 1.6 0 0 0 1.6-1.3L21.5 7H6"/></svg><span><small>Buy on</small>Amazon &#8599;</span></button>
         <button class="add" id="addBag">Add to Bag</button>
@@ -573,7 +588,7 @@
         <div class="feet-shadow"></div>
         <div class="poses" id="poses">
         <img class="pose on" id="girlImg" src="assets/real-neutral-v5.webp" alt="Model in a white oversized shirt and beige wide-leg trousers, trying on bags and shoes" decoding="async">
-        <img class="pose" id="girlImg2" alt="" decoding="async">
+        <img class="pose" id="girlImg2" alt="Model trying on VELORA bags and shoes" decoding="async">
         </div>
         <div class="bubble" id="bubble"></div>
       </figure>
@@ -612,7 +627,7 @@
           <h3>BAGSMART Crossbody Hobo Bag</h3>
           <p>The soft quilted hobo everyone carries on travel days. BAGSMART made it light and puffy, with an adjustable strap that sits comfortably across the body and a front zip pocket that keeps your phone within reach. It swallows a wallet, sunglasses and makeup without ever feeling heavy.</p>
           <p class="best">Best for: <span>travel, errands and hands-free days</span></p>
-          <div class="row"><div class="price">$24.42<small>on Amazon</small></div>
+          <div class="row"><div class="price">$24.42<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=BAGSMART+crossbody+hobo+bag+women+quilted&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -623,7 +638,7 @@
           <h3>Joryin Woven Crossbody Bag</h3>
           <p>Woven leather is the look of the season, and Joryin does it for a fraction of designer prices. The slouchy dumpling shape, gold chain strap and soft folds take it straight from a daytime crossbody to an evening clutch — one bag, two lives.</p>
           <p class="best">Best for: <span>evenings out and dressy everyday looks</span></p>
-          <div class="row"><div class="price">$25.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$25.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=Joryin+woven+crossbody+bag+women&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -634,7 +649,7 @@
           <h3>FIORETTO Canvas Tote Bag</h3>
           <p>A work tote that is actually organised. FIORETTO's sturdy canvas carryall has outside pockets for your phone, pens and sunglasses, room inside for a laptop and notebooks, and both top handles and a shoulder strap. College, office or a day of meetings — everything has its place.</p>
           <p class="best">Best for: <span>work, college and laptop days</span></p>
-          <div class="row"><div class="price">$24.25<small>on Amazon</small></div>
+          <div class="row"><div class="price">$24.25<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=FIORETTO+canvas+tote+bag+women+work&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -643,9 +658,9 @@
         <div class="info">
           <div class="cc">Small Crossbody</div>
           <h3>BOSTANTEN Small Crossbody Bag</h3>
-          <p>BOSTANTEN's little leather-look crossbody is the one reviewers buy in more than one colour. Multiple zip compartments keep cards, cash and phone separate and safe, while the wide patterned strap turns a practical bag into the statement of the outfit.</p>
+          <p>BOSTANTEN's little leather-look crossbody comes in colours that pair easily with everyday outfits. Multiple zip compartments keep cards, cash and phone separate and safe, while the wide patterned strap turns a practical bag into the statement of the outfit.</p>
           <p class="best">Best for: <span>daily use, shopping and city days</span></p>
-          <div class="row"><div class="price">$34.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$34.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=BOSTANTEN+small+crossbody+bag+women&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -656,7 +671,7 @@
           <h3>YONBEN Circle Crossbody Bag</h3>
           <p>Round bags are everywhere right now, and YONBEN's clean circle purse is the easiest way in. A neat zip-around body for your phone, cards and lipstick, a long slim strap, and a shape that makes even jeans and a white shirt look styled.</p>
           <p class="best">Best for: <span>brunch, photos and minimalist outfits</span></p>
-          <div class="row"><div class="price">$21.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$21.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=YONBEN+circle+crossbody+bag+women+round+purse&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -667,7 +682,7 @@
           <h3>DREAM PAIRS Strappy Stiletto Heels</h3>
           <p>Gold strappy stilettos with a wedding-guest shine. DREAM PAIRS built these with a cushioned insole and an ankle strap that actually holds, so the elegant thin heel stays danceable long after the speeches end.</p>
           <p class="best">Best for: <span>weddings, parties and evening dresses</span></p>
-          <div class="row"><div class="price">$25.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$25.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=DREAM+PAIRS+strappy+stiletto+high+heels+women&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -678,7 +693,7 @@
           <h3>DREAM PAIRS Platform Chunky Sneakers</h3>
           <p>The white platform sneaker that goes with literally everything — trousers, dresses, denim. A chunky cushioned sole adds height without the heel pain, and the clean lace-up front keeps the look fresh season after season.</p>
           <p class="best">Best for: <span>everyday comfort with extra height</span></p>
-          <div class="row"><div class="price">$23.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$23.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=DREAM+PAIRS+platform+chunky+sneakers+women+white&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -689,7 +704,7 @@
           <h3>DREAM PAIRS Ankle-Strap Heeled Sandals</h3>
           <p>One clean strap, a steady block heel and an ankle buckle: the sandal stylists reach for when the outfit should do the talking. The chunky heel means real stability on pavements, lawns and dance floors alike.</p>
           <p class="best">Best for: <span>dresses, office evenings and events</span></p>
-          <div class="row"><div class="price">$35.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$35.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=DREAM+PAIRS+ankle+strap+heeled+sandals+women+chunky&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -698,9 +713,9 @@
         <div class="info">
           <div class="cc">Boots</div>
           <h3>DREAM PAIRS Lug-Sole Ankle Boots</h3>
-          <p>DREAM PAIRS' lug-sole boots have sat at the top of Amazon's women's ankle-boot bestsellers for a reason. Lace-up combat styling, a grippy chunky sole and a cushioned footbed that survives a full day on your feet — with dresses or denim.</p>
+          <p>DREAM PAIRS' lug-sole boots bring a sturdy, everyday look to dresses and denim alike. Lace-up combat styling, a grippy chunky sole and a cushioned footbed that survives a full day on your feet — with dresses or denim.</p>
           <p class="best">Best for: <span>autumn, winter and edgy everyday looks</span></p>
-          <div class="row"><div class="price">$40–$46<small>on Amazon</small></div>
+          <div class="row"><div class="price">$40–$46<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=DREAM+PAIRS+lug+sole+combat+ankle+boots+women&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -709,9 +724,9 @@
         <div class="info">
           <div class="cc">Flats</div>
           <h3>DREAM PAIRS Mary Jane Ballet Flats</h3>
-          <p>Mary Janes are back, and this glossy pair is the comfortable way to wear them. A soft round toe, a buckle strap that stays put and arch support reviewers keep praising — pretty enough for a dress, kind enough for a full workday.</p>
+          <p>Mary Janes are back, and this glossy pair is the comfortable way to wear them. A soft round toe, a buckle strap that stays put and arch support for longer days — pretty enough for a dress, kind enough for a full workday.</p>
           <p class="best">Best for: <span>work, walking and all-day comfort</span></p>
-          <div class="row"><div class="price">$35.99<small>on Amazon</small></div>
+          <div class="row"><div class="price">$35.99<small>final price on Amazon</small></div>
           <a class="buy" href="https://www.amazon.com/s?k=DREAM+PAIRS+Mary+Jane+ballet+flats+women&amp;tag=zeeshanuk-20" target="_blank" rel="sponsored noopener noreferrer">Find on Amazon &#8599;</a></div>
         </div>
       </article>
@@ -721,6 +736,7 @@
   <section class="collection">
     <h2>The <i>Collection</i></h2>
     <p>Tap any piece and it swings to the front of the rail, in 3D.</p>
+    <p class="price-note">Prices below are guide prices — the final price, including any taxes and shipping, is shown on Amazon before you pay. No hidden charges are added by VELORA.</p>
     <p class="filter-note" id="filterNote" aria-live="polite"></p><div class="grid" id="grid"><article class="card"><div class="ph"><img src="assets/prod-milano-v5.webp" alt="Milano Top-Handle Bag" loading="lazy"></div><div class="info"><div class="cc">Handbag</div><h3>Milano Top-Handle Bag</h3><div class="cp"><b>$89</b><s>$129</s></div></div></article>
 <article class="card"><div class="ph"><img src="assets/prod-valentina-v5.webp" alt="Valentina Stiletto Heels" loading="lazy"></div><div class="info"><div class="cc">Heels</div><h3>Valentina Stiletto Heels</h3><div class="cp"><b>$64</b><s>$95</s></div></div></article>
 <article class="card"><div class="ph"><img src="assets/prod-riviera-v5.webp" alt="Riviera Satchel" loading="lazy"></div><div class="info"><div class="cc">Satchel</div><h3>Riviera Satchel</h3><div class="cp"><b>$99</b><s>$149</s></div></div></article>
@@ -733,16 +749,25 @@
 <footer>
   <div class="brand"><svg viewBox="0 0 252 56" role="img" aria-label="VELORA — Bags and Shoes"><defs><linearGradient id="lgFoot" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#3b82f6"/><stop offset="1" stop-color="#1d4ed8"/></linearGradient></defs><rect x="2" y="6" width="44" height="44" rx="13" fill="url(#lgFoot)"/><path d="M17.5 15.5a6.5 6.5 0 0 1 13 0" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/><path d="M13.5 19 L24 41.5 L34.5 19" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/><circle cx="24" cy="15.5" r="2.1" fill="#bfdbfe"/><text x="58" y="31" font-family="Cormorant Garamond,Georgia,serif" font-size="31" font-weight="700" letter-spacing="3.5" fill="#3a0f34">VEL<tspan fill="#2563eb">O</tspan>RA</text><text x="59" y="47" font-family="Manrope,system-ui,sans-serif" font-size="8.6" font-weight="800" letter-spacing="4.6" fill="#2563eb">BAGS &amp; SHOES</text></svg></div>
   Bags and shoes you can see in 3D, in every colour, and tried on before you buy.<br>
-  <span style="font-size:12.5px">Affiliate disclosure: as an Amazon Associate, VELORA earns from qualifying purchases made through links on this site — at no extra cost to you. The price you pay on Amazon is the same either way.</span>
+  <div class="foot-business">VELORA — Bags &amp; Shoes</div>
+  <span style="font-size:12.5px">VELORA is an online showcase and Amazon affiliate storefront. Purchases are completed on Amazon; VELORA does not sell or ship products itself.<br>Affiliate disclosure: as an Amazon Associate, VELORA earns from qualifying purchases made through links on this site — at no extra cost to you. The price you pay on Amazon is the same either way.</span>
   <nav class="foot-links" aria-label="VELORA information">
     <button type="button" data-info="about">About</button>
     <button type="button" data-info="contact">Contact</button>
     <button type="button" data-info="privacy">Privacy Policy</button>
     <button type="button" data-info="terms">Terms of Service</button>
+    <button type="button" data-info="refund">Refund &amp; Returns</button>
     <button type="button" data-info="disclosure">Affiliate Disclosure</button>
   </nav>
   <div class="copyright">&copy; 2026 VELORA. All rights reserved.</div>
 </footer>
+<div class="cookie-banner" id="cookieBanner" role="region" aria-label="Cookie consent" hidden>
+  <p><b>Your privacy choice.</b> VELORA does not use analytics or advertising cookies. We only save your cookie choice in your browser (local storage) so we do not ask again. If you follow a link to Amazon, Amazon may set its own cookies under its privacy policy.</p>
+  <div class="cookie-actions">
+    <button type="button" class="cookie-accept" id="cookieAccept">Accept</button>
+    <button type="button" class="cookie-reject" id="cookieReject">Reject</button>
+  </div>
+</div>
 <div class="info-modal" id="infoModal" role="dialog" aria-modal="true" aria-labelledby="infoTitle" inert>
   <div class="info-card">
     <button class="info-x" id="infoX" aria-label="Close"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
@@ -752,7 +777,7 @@
 </div>
 
 <div class="sticky-cart" id="stickyCart" aria-label="Add to cart" inert>
-  <img id="scImg" alt="">
+  <img id="scImg" alt="Selected VELORA product">
   <div class="sc-info"><b id="scName"></b><span id="scPrice"></span></div>
   <button class="add sc-add" id="scAdd">Add to Cart</button>
   <button class="sc-cart" id="scCartBtn" aria-label="Open cart">
@@ -782,7 +807,7 @@
    ===================================================================== */
 var PRODUCTS = [
   { id:'milano', amazon:'', w:90, type:'bag', cat:'Handbag', name:'Milano Top-Handle Bag', img:'assets/prod-milano-v5.webp',
-    price:89, old:129, rating:'4.8', badge:'Bestseller',
+    price:89, old:129, badge:'VELORA pick',
     desc:'A structured silhouette in smooth leather with a polished silver clasp. Carries the day beautifully — phone, wallet, makeup and more.',
     colors:[
       {n:'Bordeaux', hex:'#7c2126', f:[0,1,1,0]},
@@ -791,7 +816,7 @@ var PRODUCTS = [
       {n:'Plum',     hex:'#782471', f:[307,1,1.12,0]},
       {n:'Noir',     hex:'#1c1a20', f:[0,.25,.62,.95]} ]},
   { id:'valentina', amazon:'', clips:[156,255], short:'Valentina Heels', type:'shoe', cat:'Heels', name:'Valentina Stiletto Heels', img:'assets/prod-valentina-v5.webp',
-    price:64, old:95, rating:'4.7', badge:'-33%',
+    price:64, old:95, badge:'-33%',
     desc:'Glossy patent pointed toe on an elegant 85mm stiletto, with a cushioned insole made for long evenings.',
     colors:[
       {n:'Scarlet', hex:'#771421', f:[0,1,1,0]},
@@ -800,7 +825,7 @@ var PRODUCTS = [
       {n:'Plum',    hex:'#72176a', f:[312,1,1.14,0]},
       {n:'Noir',    hex:'#1c1a20', f:[0,.25,.6,.95]} ]},
   { id:'riviera', amazon:'', w:87, type:'bag', cat:'Satchel', name:'Riviera Satchel', img:'assets/prod-riviera-v5.webp',
-    price:99, old:149, rating:'4.9', badge:'New',
+    price:99, old:149, badge:'New',
     desc:'Twin rolled handles, a clean flap front and room for a tablet. The everyday bag that looks anything but everyday.',
     colors:[
       {n:'Cobalt',  hex:'#285088', f:[0,1,1,0]},
@@ -809,7 +834,7 @@ var PRODUCTS = [
       {n:'Violet',  hex:'#683e8f', f:[53,1.05,1.02,0]},
       {n:'Noir',    hex:'#1c1a20', f:[0,.25,.6,.95]} ]},
   { id:'capri', amazon:'', clips:[38,124], short:'Capri Sandals', type:'shoe', cat:'Sandals', name:'Capri Satin Block Heels', img:'assets/prod-capri-v5.webp',
-    price:58, old:82, rating:'4.6', badge:'New',
+    price:58, old:82, badge:'New',
     desc:'Lustrous satin straps on a steady block heel, finished with a delicate ankle buckle. Wedding-guest approved.',
     colors:[
       {n:'Sapphire',hex:'#153870', f:[0,1,1,0]},
@@ -818,7 +843,7 @@ var PRODUCTS = [
       {n:'Violet',  hex:'#532979', f:[51,1.05,1.05,0]},
       {n:'Noir',    hex:'#1c1a20', f:[0,.25,.62,.95]} ]},
   { id:'luna', amazon:'', w:75, type:'bag', cat:'Shoulder Bag', name:'Luna Crescent Bag', img:'assets/prod-luna-v5.webp',
-    price:74, old:110, rating:'4.8', badge:'Trending',
+    price:74, old:110, badge:'Trending',
     desc:'The soft crescent curve everyone is carrying. Slouchy smooth leather, silver zip, sits perfectly under the arm.',
     colors:[
       {n:'Rose',    hex:'#ac455a', f:[0,1,1,0]},
@@ -827,7 +852,7 @@ var PRODUCTS = [
       {n:'Royal Blue',hex:'#3d61a8', f:[244,1,1.02,0]},
       {n:'Noir',    hex:'#1c1a20', f:[0,.25,.6,.95]} ]},
   { id:'aria', amazon:'', clips:[152,252], short:'Aria Sneakers', type:'shoe', cat:'Sneakers', name:'Aria Platform Sneakers', img:'assets/prod-aria-v5.webp',
-    price:69, old:98, rating:'4.7', badge:'Trending',
+    price:69, old:98, badge:'Trending',
     desc:'Suede-panelled platform sneakers with a cloud-soft sole. Height, comfort and colour in one step.',
     colors:[
       {n:'Magenta', hex:'#b8377a', f:[0,1,1,0]},
@@ -895,7 +920,7 @@ var HANGERS={
   'aria':'assets/hanger-aria.webp'
 };
 function hangerImg(p){
-  return '<img class="hanger" src="'+HANGERS[p.id]+'" alt="" aria-hidden="true" draggable="false">';
+  return '<img class="hanger" src="'+HANGERS[p.id]+'" alt="Wooden hanger holding '+p.name+'" draggable="false">';
 }
 
 function buildTrack(){
@@ -1025,9 +1050,10 @@ function sync(){
   var html='<div class="fade-swap">'
     +'<div class="d-cat">'+p.cat+' · '+p.badge+'</div>'
     +'<h1 class="d-name">'+p.name+'</h1>'
-    +'<div class="d-stars">★★★★★<span>'+p.rating+' rating</span></div>'
+    +'<div class="d-rating-note">See current ratings &amp; reviews on Amazon</div>'
     +'<p class="d-desc">'+p.desc+'</p>'
     +'<div class="d-price"><b>'+money(p.price)+'</b><s>'+money(p.old)+'</s><em>SAVE '+off+'%</em></div>'
+    +'<p class="price-note">Guide price only — the final price, including any taxes and shipping, is shown on Amazon before you pay.</p>'
     +'<div class="d-label lbl-color">Colour &nbsp;<b id="colorName">'+c.n+'</b></div>'
     +'<div class="swatches" id="swatches">'
     + p.colors.map(function(cc,i){
@@ -1169,7 +1195,7 @@ function addToCart(openAfter,sourceImg,beforeOpen,product){
   /* trolley ki tokri ka munh: button ke icon wali jagah, thoda upar */
   var mouthX=b.left+30, mouthY=b.top+b.height*0.42;
   var fly=document.createElement('img');
-  fly.src=p.img; fly.className='fly'; fly.alt='';
+  fly.src=p.img; fly.className='fly'; fly.alt=p.name;
   fly.style.cssText='left:'+r.left+'px;top:'+r.top+'px;width:'+r.width+'px;height:'+r.height
     +'px;object-fit:contain;z-index:200;filter:'+filterCss(c);
   document.body.appendChild(fly);
@@ -1212,7 +1238,7 @@ function updateCart(){
     foot.innerHTML=''; return;
   }
   box.innerHTML=cart.map(function(x,i){
-    return '<div class="ci"><div class="th"><img src="'+x.p.img+'" alt="" style="filter:'+filterCss(x.color)+'"></div>'
+    return '<div class="ci"><div class="th"><img src="'+x.p.img+'" alt="'+x.p.name+'" style="filter:'+filterCss(x.color)+'"></div>'
       +'<div><h4>'+x.p.name+'</h4><div class="v">'+x.color.n+(x.size?' · Size '+x.size:'')+'</div>'
       +'<div class="p">'+money(x.p.price*x.qty)+'</div>'
       +'<div class="each">'+money(x.p.price)+' each</div></div>'
@@ -1222,7 +1248,7 @@ function updateCart(){
       +'<button data-a="+" data-i="'+i+'" aria-label="Add one">+</button></div></div></div>';
   }).join('');
   var total=cart.reduce(function(s,x){return s+x.p.price*x.qty;},0);
-  foot.innerHTML='<div class="total"><span>Total</span><b>'+money(total)+'</b></div>'
+  foot.innerHTML='<div class="total"><span>Guide total</span><b>'+money(total)+'</b></div><p class="price-note">Estimate only — checkout and the final price, including any taxes and shipping, are on Amazon. VELORA adds no hidden charges.</p>'
     +'<button class="checkout" id="checkoutBtn">Checkout</button>'
     +'<p class="demo-note" id="checkoutNote"></p>';
   document.getElementById('checkoutBtn').addEventListener('click',function(){
@@ -1258,7 +1284,7 @@ var stickyEl=document.getElementById('stickyCart'),
 function setSticky(p){
   if(!p) return;
   stickyP=p;
-  scImg.src=p.img;
+  scImg.src=p.img; scImg.alt=p.name;
   scImg.style.filter=filterCss(p.colors[colorIdx[p.id]]);
   scName.textContent=p.name;
   scPrice.innerHTML=money(p.price)+'<s>'+money(p.old)+'</s>';
@@ -1297,9 +1323,10 @@ function openQuickView(p){
     +'<div class="qv-info">'
     +'<div class="d-cat">'+p.cat+' &middot; '+p.badge+'</div>'
     +'<h2 class="d-name">'+p.name+'</h2>'
-    +'<div class="d-stars">&#9733;&#9733;&#9733;&#9733;&#9733;<span>'+p.rating+' rating</span></div>'
+    +'<div class="d-rating-note">See current ratings &amp; reviews on Amazon</div>'
     +'<p class="d-desc">'+p.desc+'</p>'
     +'<div class="d-price"><b>'+money(p.price)+'</b><s>'+money(p.old)+'</s><em>SAVE '+off+'%</em></div>'
+    +'<p class="price-note">Guide price only — the final price, including any taxes and shipping, is shown on Amazon before you pay.</p>'
     +'<div class="d-label lbl-color">Colour &nbsp;<b id="qvColorName">'+c.n+'</b></div>'
     +'<div class="swatches" id="qvSwatches">'
     + p.colors.map(function(cc,i){
@@ -1428,9 +1455,10 @@ function tryInfo(p){
   var off=Math.round((1-p.price/p.old)*100);
   lookInfo.innerHTML=
       '<div class="d-price"><b>'+money(p.price)+'</b><s>'+money(p.old)+'</s><em>SAVE '+off+'%</em></div>'
+    + '<p class="price-note">Guide price only — the final price, including any taxes and shipping, is shown on Amazon before you pay.</p>'
     + '<span class="wearing"><i></i>She is wearing it</span>'
     + '<h3>'+p.name+'</h3>'
-    + '<div class="d-stars">&#9733;&#9733;&#9733;&#9733;&#9733;<span>'+p.rating+' rating &middot; '+p.cat+'</span></div>'
+    + '<div class="d-rating-note">See current ratings &amp; reviews on Amazon &middot; '+p.cat+'</div>'
     + '<p class="d-desc">'+p.desc+'</p>'
     + '<div class="look-lines">'
     + '<div><span>'+shortOf(lookShoe)+'</span><span>'+money(lookShoe.price)+'</span></div>'
@@ -1811,9 +1839,10 @@ if('IntersectionObserver' in window){
 /* Footer info pages (About / Contact / Privacy / Terms / Disclosure) */
 var INFO={
  about:{t:'About VELORA',b:'<p>VELORA is a small online boutique for women\'s bags and shoes. Instead of flat catalogue photos, you can swing each piece to the front of a 3D rail, change its colour, and see it tried on before you decide.</p><p>Our Amazon Picks are hand-chosen bags and shoes with plain-English notes on who each one suits. Prices and availability are always confirmed on Amazon.</p>'},
- contact:{t:'Contact',b:'<p>Questions about a pick, a colour or a broken link? Email us at <a href="mailto:REPLACE-WITH-YOUR-EMAIL@example.com">REPLACE-WITH-YOUR-EMAIL@example.com</a>.</p><p><b>Store owner:</b> replace that placeholder with your real contact email before promoting the site.</p><p>For orders, delivery and returns, please use your Amazon account — checkout and shipping are handled by Amazon.</p>'},
- privacy:{t:'Privacy Policy',b:'<p>VELORA does not ask you to create an account and does not collect payment details. Your cart on this page exists only in your browser while the page is open.</p><p>When you follow a link to Amazon, Amazon may use cookies to recognise that the visit came from VELORA, under Amazon\'s own privacy policy. Our hosting provider may keep standard server logs (such as page requested and browser type) for security and traffic statistics.</p><p>We do not sell personal information. If you email us, we use your message only to reply.</p>'},
- terms:{t:'Terms of Service',b:'<p>VELORA is a showcase and affiliate storefront. Products are sold, shipped and returned through Amazon or its sellers, under their terms.</p><p>Prices, colours, sizes and availability shown here were checked when each pick was written and can change; the Amazon listing is always the final source. Product images and brand names belong to their respective owners.</p><p>By using this site you agree to check the full listing on Amazon before buying.</p>'},
+ contact:{t:'Contact',b:'<p><b>VELORA — Bags &amp; Shoes.</b> Our direct contact email is coming soon; we would rather say that honestly than publish an address that does not work.</p><p>For orders, delivery, cancellations, refunds and returns, please use your Amazon account — checkout, shipping and after-sales support are handled by Amazon or its sellers.</p><p><b>Complaints / grievance:</b> until our contact channel is published here, order-related complaints should be raised through Amazon so they are recorded against your order.</p>'},
+ privacy:{t:'Privacy Policy',b:'<p>VELORA does not ask you to create an account and does not collect payment details. Your cart on this page exists only in your browser while the page is open.</p><p>We do not use analytics or advertising cookies. The cookie banner saves only your Accept/Reject choice in your browser local storage (key: velora-cookie-consent) so we do not ask again; you can clear it any time in your browser settings.</p><p>When you follow a link to Amazon, Amazon may use cookies to recognise that the visit came from VELORA, under Amazon\'s own privacy policy. Our hosting provider may keep standard server logs (such as page requested and browser type) for security and traffic statistics.</p><p>We do not sell personal information.</p>'},
+ terms:{t:'Terms of Service',b:'<p>VELORA is a showcase and affiliate storefront. VELORA does not sell, ship or take payment for products itself. Products are sold, shipped, cancelled and returned through Amazon or its sellers, under their terms.</p><p>Prices shown here are guide prices and can change. The final price — including any taxes, shipping or other charges — is the price shown on Amazon before you pay. VELORA adds no hidden charges. Colours, sizes and availability can also change; the Amazon listing is always the final source. Product images and brand names belong to their respective owners.</p><p>By using this site you agree to check the full listing, seller, delivery estimate and return terms on Amazon before buying.</p>'},
+ refund:{t:'Refund &amp; Returns',b:'<p><b>VELORA does not sell products itself.</b> Every purchase is completed on Amazon, with Amazon or an Amazon seller as the seller of record.</p><p>That means cancellations, refunds, returns and exchanges are handled under <b>Amazon\'s and the seller\'s policies</b> for your order — not by VELORA. We cannot issue a refund for an Amazon order.</p><p>To cancel, return or ask for a refund, open <b>Your Orders</b> in your Amazon account and follow the options shown for that item. Keep your Amazon order confirmation; it is your proof of purchase. Check the return window and any return-shipping terms on the listing before you order, as they can differ by seller and product.</p><p>If an item arrives damaged or different from its listing, raise it through Amazon promptly so it is recorded against your order.</p>'},
  disclosure:{t:'Affiliate Disclosure',b:'<p>As an Amazon Associate, VELORA earns from qualifying purchases.</p><p>Links marked \u201CFind on Amazon\u201D contain our affiliate tag. If you buy through one, Amazon may pay us a small commission at no extra cost to you — your price is exactly the same.</p><p>Some buttons open Amazon search results for matching products rather than one fixed listing, so please check the seller, price, colour and size before you order.</p>'}
 };
 (function(){
@@ -1828,6 +1857,21 @@ var INFO={
   document.getElementById('infoX').addEventListener('click',close);
   m.addEventListener('click',function(e){if(e.target===m)close();});
   document.addEventListener('keydown',function(e){if(e.key==='Escape')close();});
+})();
+/* Cookie consent: sirf choice localStorage mein yaad rakhta hai.
+   VELORA par analytics/ads cookies nahi hain. */
+(function(){
+  var KEY='velora-cookie-consent', banner=document.getElementById('cookieBanner');
+  var saved=null;
+  try{ saved=localStorage.getItem(KEY); }catch(e){}
+  if(!saved && banner) banner.hidden=false;
+  function choose(v){
+    try{ localStorage.setItem(KEY,v); }catch(e){}
+    if(banner) banner.hidden=true;
+  }
+  var a=document.getElementById('cookieAccept'), r=document.getElementById('cookieReject');
+  if(a) a.addEventListener('click',function(){ choose('accepted'); });
+  if(r) r.addEventListener('click',function(){ choose('rejected'); });
 })();
 buildTrack(); sync(); updateCart(); SP=spacing(); render(0); tryTick(0);
 requestAnimationFrame(loop);
